@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T20:55:47Z",
+  "generated": "2026-12-01T04:35:00Z",
   "lookback_days": 90,
   "min_games": 8,
   "leagues": [
@@ -68,9 +68,9 @@
       "team": "Team WE",
       "n_games": 10,
       "wins": 2,
-      "avg_pred": 0.118,
+      "avg_pred": 0.1181,
       "actual_wr": 0.2,
-      "closing_rate": 0.082
+      "closing_rate": 0.0819
     },
     {
       "team": "Team Liquid",
@@ -86,7 +86,7 @@
       "wins": 4,
       "avg_pred": 0.3079,
       "actual_wr": 0.3636,
-      "closing_rate": 0.0558
+      "closing_rate": 0.0557
     },
     {
       "team": "FlyQuest",
@@ -100,17 +100,17 @@
       "team": "LYON",
       "n_games": 32,
       "wins": 16,
-      "avg_pred": 0.4517,
+      "avg_pred": 0.4518,
       "actual_wr": 0.5,
-      "closing_rate": 0.0483
+      "closing_rate": 0.0482
     },
     {
       "team": "Anyone's Legend",
       "n_games": 13,
       "wins": 6,
-      "avg_pred": 0.4239,
+      "avg_pred": 0.4238,
       "actual_wr": 0.4615,
-      "closing_rate": 0.0376
+      "closing_rate": 0.0377
     },
     {
       "team": "MVK Esports",
@@ -118,7 +118,7 @@
       "wins": 6,
       "avg_pred": 0.4475,
       "actual_wr": 0.4615,
-      "closing_rate": 0.014
+      "closing_rate": 0.0141
     },
     {
       "team": "L\u00d8S",
@@ -158,7 +158,7 @@
       "team": "Natus Vincere",
       "n_games": 9,
       "wins": 4,
-      "avg_pred": 0.5505,
+      "avg_pred": 0.5506,
       "actual_wr": 0.4444,
       "closing_rate": -0.1061
     },
@@ -216,13 +216,13 @@
       "wins": 16,
       "avg_pred": 0.6062,
       "actual_wr": 0.5714,
-      "closing_rate": -0.0348
+      "closing_rate": -0.0347
     },
     {
       "team": "Movistar KOI",
       "n_games": 22,
       "wins": 10,
-      "avg_pred": 0.476,
+      "avg_pred": 0.4759,
       "actual_wr": 0.4545,
       "closing_rate": -0.0214
     },
@@ -230,9 +230,9 @@
       "team": "G2 Esports",
       "n_games": 14,
       "wins": 9,
-      "avg_pred": 0.6549,
+      "avg_pred": 0.655,
       "actual_wr": 0.6429,
-      "closing_rate": -0.012
+      "closing_rate": -0.0121
     },
     {
       "team": "Hanwha Life Esports",
@@ -256,7 +256,7 @@
       "wins": 6,
       "avg_pred": 0.4475,
       "actual_wr": 0.4615,
-      "closing_rate": 0.014
+      "closing_rate": 0.0141
     }
   ]
 }
