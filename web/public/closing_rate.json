@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T23:35:16Z",
+  "generated": "2026-12-14T04:56:05Z",
   "lookback_days": 90,
   "min_games": 8,
   "leagues": [
@@ -28,7 +28,7 @@
       "team": "Top Esports",
       "n_games": 14,
       "wins": 8,
-      "avg_pred": 0.3916,
+      "avg_pred": 0.3917,
       "actual_wr": 0.5714,
       "closing_rate": 0.1798
     },
