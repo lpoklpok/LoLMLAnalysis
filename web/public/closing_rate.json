@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T03:32:46Z",
+  "generated": "2026-12-16T06:57:17Z",
   "lookback_days": 90,
   "min_games": 8,
   "leagues": [
@@ -20,9 +20,9 @@
       "team": "Shopify Rebellion",
       "n_games": 14,
       "wins": 7,
-      "avg_pred": 0.2979,
+      "avg_pred": 0.2978,
       "actual_wr": 0.5,
-      "closing_rate": 0.2021
+      "closing_rate": 0.2022
     },
     {
       "team": "Top Esports",
@@ -30,7 +30,7 @@
       "wins": 8,
       "avg_pred": 0.3918,
       "actual_wr": 0.5714,
-      "closing_rate": 0.1796
+      "closing_rate": 0.1797
     },
     {
       "team": "Disguised",
@@ -38,13 +38,13 @@
       "wins": 10,
       "avg_pred": 0.6081,
       "actual_wr": 0.7692,
-      "closing_rate": 0.1611
+      "closing_rate": 0.1612
     },
     {
       "team": "Gen.G",
       "n_games": 15,
       "wins": 11,
-      "avg_pred": 0.6539,
+      "avg_pred": 0.654,
       "actual_wr": 0.7333,
       "closing_rate": 0.0794
     },
@@ -92,7 +92,7 @@
       "team": "T1",
       "n_games": 13,
       "wins": 8,
-      "avg_pred": 0.5984,
+      "avg_pred": 0.5983,
       "actual_wr": 0.6154,
       "closing_rate": 0.017
     },
@@ -110,7 +110,7 @@
       "wins": 5,
       "avg_pred": 0.4896,
       "actual_wr": 0.5,
-      "closing_rate": 0.0104
+      "closing_rate": 0.0105
     },
     {
       "team": "Invictus Gaming",
@@ -142,9 +142,9 @@
       "team": "G2 Esports",
       "n_games": 8,
       "wins": 4,
-      "avg_pred": 0.6988,
+      "avg_pred": 0.6989,
       "actual_wr": 0.5,
-      "closing_rate": -0.1988
+      "closing_rate": -0.1989
     },
     {
       "team": "FlyQuest",
@@ -160,7 +160,7 @@
       "wins": 3,
       "avg_pred": 0.4824,
       "actual_wr": 0.3333,
-      "closing_rate": -0.1491
+      "closing_rate": -0.149
     },
     {
       "team": "Cloud9",
@@ -200,7 +200,7 @@
       "wins": 5,
       "avg_pred": 0.4896,
       "actual_wr": 0.5,
-      "closing_rate": 0.0104
+      "closing_rate": 0.0105
     },
     {
       "team": "MVK Esports",
@@ -214,7 +214,7 @@
       "team": "T1",
       "n_games": 13,
       "wins": 8,
-      "avg_pred": 0.5984,
+      "avg_pred": 0.5983,
       "actual_wr": 0.6154,
       "closing_rate": 0.017
     },
