@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T14:10:26Z",
+  "generated": "2026-12-20T18:17:04Z",
   "lookback_days": 90,
   "min_games": 8,
   "leagues": [
@@ -20,25 +20,25 @@
       "team": "Disguised",
       "n_games": 13,
       "wins": 10,
-      "avg_pred": 0.6079,
+      "avg_pred": 0.6081,
       "actual_wr": 0.7692,
-      "closing_rate": 0.1614
+      "closing_rate": 0.1612
     },
     {
       "team": "Top Esports",
       "n_games": 10,
       "wins": 5,
-      "avg_pred": 0.3411,
+      "avg_pred": 0.3414,
       "actual_wr": 0.5,
-      "closing_rate": 0.1589
+      "closing_rate": 0.1586
     },
     {
       "team": "Shopify Rebellion",
       "n_games": 9,
       "wins": 4,
-      "avg_pred": 0.3311,
+      "avg_pred": 0.3309,
       "actual_wr": 0.4444,
-      "closing_rate": 0.1134
+      "closing_rate": 0.1135
     },
     {
       "team": "LYON",
@@ -52,25 +52,25 @@
       "team": "Gen.G",
       "n_games": 15,
       "wins": 11,
-      "avg_pred": 0.6542,
+      "avg_pred": 0.654,
       "actual_wr": 0.7333,
-      "closing_rate": 0.0791
+      "closing_rate": 0.0794
     },
     {
       "team": "FURIA",
       "n_games": 11,
       "wins": 4,
-      "avg_pred": 0.3077,
+      "avg_pred": 0.3079,
       "actual_wr": 0.3636,
-      "closing_rate": 0.0559
+      "closing_rate": 0.0557
     },
     {
       "team": "Karmine Corp",
       "n_games": 22,
       "wins": 15,
-      "avg_pred": 0.6474,
+      "avg_pred": 0.6475,
       "actual_wr": 0.6818,
-      "closing_rate": 0.0344
+      "closing_rate": 0.0343
     },
     {
       "team": "Team Liquid",
@@ -92,15 +92,15 @@
       "team": "T1",
       "n_games": 13,
       "wins": 8,
-      "avg_pred": 0.5982,
+      "avg_pred": 0.5984,
       "actual_wr": 0.6154,
-      "closing_rate": 0.0172
+      "closing_rate": 0.017
     },
     {
       "team": "Invictus Gaming",
       "n_games": 13,
       "wins": 7,
-      "avg_pred": 0.5232,
+      "avg_pred": 0.5233,
       "actual_wr": 0.5385,
       "closing_rate": 0.0152
     },
@@ -108,7 +108,7 @@
       "team": "MVK Esports",
       "n_games": 13,
       "wins": 6,
-      "avg_pred": 0.4476,
+      "avg_pred": 0.4475,
       "actual_wr": 0.4615,
       "closing_rate": 0.014
     },
@@ -116,9 +116,9 @@
       "team": "L\u00d8S",
       "n_games": 10,
       "wins": 5,
-      "avg_pred": 0.4898,
+      "avg_pred": 0.4896,
       "actual_wr": 0.5,
-      "closing_rate": 0.0102
+      "closing_rate": 0.0104
     },
     {
       "team": "Maryville University",
@@ -126,15 +126,15 @@
       "wins": 9,
       "avg_pred": 0.6807,
       "actual_wr": 0.6429,
-      "closing_rate": -0.0379
+      "closing_rate": -0.0378
     },
     {
       "team": "Movistar KOI",
       "n_games": 8,
       "wins": 2,
-      "avg_pred": 0.3353,
+      "avg_pred": 0.3349,
       "actual_wr": 0.25,
-      "closing_rate": -0.0853
+      "closing_rate": -0.0849
     }
   ],
   "throwers": [
@@ -150,7 +150,7 @@
       "team": "Cupid Esports",
       "n_games": 9,
       "wins": 3,
-      "avg_pred": 0.4825,
+      "avg_pred": 0.4824,
       "actual_wr": 0.3333,
       "closing_rate": -0.1491
     },
@@ -158,9 +158,9 @@
       "team": "Movistar KOI",
       "n_games": 8,
       "wins": 2,
-      "avg_pred": 0.3353,
+      "avg_pred": 0.3349,
       "actual_wr": 0.25,
-      "closing_rate": -0.0853
+      "closing_rate": -0.0849
     },
     {
       "team": "Maryville University",
@@ -168,21 +168,21 @@
       "wins": 9,
       "avg_pred": 0.6807,
       "actual_wr": 0.6429,
-      "closing_rate": -0.0379
+      "closing_rate": -0.0378
     },
     {
       "team": "L\u00d8S",
       "n_games": 10,
       "wins": 5,
-      "avg_pred": 0.4898,
+      "avg_pred": 0.4896,
       "actual_wr": 0.5,
-      "closing_rate": 0.0102
+      "closing_rate": 0.0104
     },
     {
       "team": "MVK Esports",
       "n_games": 13,
       "wins": 6,
-      "avg_pred": 0.4476,
+      "avg_pred": 0.4475,
       "actual_wr": 0.4615,
       "closing_rate": 0.014
     },
@@ -190,7 +190,7 @@
       "team": "Invictus Gaming",
       "n_games": 13,
       "wins": 7,
-      "avg_pred": 0.5232,
+      "avg_pred": 0.5233,
       "actual_wr": 0.5385,
       "closing_rate": 0.0152
     },
@@ -198,9 +198,9 @@
       "team": "T1",
       "n_games": 13,
       "wins": 8,
-      "avg_pred": 0.5982,
+      "avg_pred": 0.5984,
       "actual_wr": 0.6154,
-      "closing_rate": 0.0172
+      "closing_rate": 0.017
     },
     {
       "team": "Bilibili Gaming",
@@ -222,25 +222,25 @@
       "team": "Karmine Corp",
       "n_games": 22,
       "wins": 15,
-      "avg_pred": 0.6474,
+      "avg_pred": 0.6475,
       "actual_wr": 0.6818,
-      "closing_rate": 0.0344
+      "closing_rate": 0.0343
     },
     {
       "team": "FURIA",
       "n_games": 11,
       "wins": 4,
-      "avg_pred": 0.3077,
+      "avg_pred": 0.3079,
       "actual_wr": 0.3636,
-      "closing_rate": 0.0559
+      "closing_rate": 0.0557
     },
     {
       "team": "Gen.G",
       "n_games": 15,
       "wins": 11,
-      "avg_pred": 0.6542,
+      "avg_pred": 0.654,
       "actual_wr": 0.7333,
-      "closing_rate": 0.0791
+      "closing_rate": 0.0794
     },
     {
       "team": "LYON",
@@ -254,9 +254,9 @@
       "team": "Shopify Rebellion",
       "n_games": 9,
       "wins": 4,
-      "avg_pred": 0.3311,
+      "avg_pred": 0.3309,
       "actual_wr": 0.4444,
-      "closing_rate": 0.1134
+      "closing_rate": 0.1135
     }
   ]
 }
