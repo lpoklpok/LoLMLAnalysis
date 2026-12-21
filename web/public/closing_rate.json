@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T18:17:04Z",
+  "generated": "2026-12-21T17:41:23Z",
   "lookback_days": 90,
   "min_games": 8,
   "leagues": [
@@ -38,7 +38,7 @@
       "wins": 4,
       "avg_pred": 0.3309,
       "actual_wr": 0.4444,
-      "closing_rate": 0.1135
+      "closing_rate": 0.1136
     },
     {
       "team": "LYON",
@@ -92,9 +92,9 @@
       "team": "T1",
       "n_games": 13,
       "wins": 8,
-      "avg_pred": 0.5984,
+      "avg_pred": 0.5983,
       "actual_wr": 0.6154,
-      "closing_rate": 0.017
+      "closing_rate": 0.0171
     },
     {
       "team": "Invictus Gaming",
@@ -198,9 +198,9 @@
       "team": "T1",
       "n_games": 13,
       "wins": 8,
-      "avg_pred": 0.5984,
+      "avg_pred": 0.5983,
       "actual_wr": 0.6154,
-      "closing_rate": 0.017
+      "closing_rate": 0.0171
     },
     {
       "team": "Bilibili Gaming",
@@ -256,7 +256,7 @@
       "wins": 4,
       "avg_pred": 0.3309,
       "actual_wr": 0.4444,
-      "closing_rate": 0.1135
+      "closing_rate": 0.1136
     }
   ]
 }
