@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T19:53:20Z",
+  "generated": "2026-12-24T15:30:29Z",
   "lookback_days": 90,
   "min_games": 8,
   "leagues": [
@@ -68,9 +68,9 @@
       "team": "Karmine Corp",
       "n_games": 22,
       "wins": 15,
-      "avg_pred": 0.6475,
+      "avg_pred": 0.6474,
       "actual_wr": 0.6818,
-      "closing_rate": 0.0343
+      "closing_rate": 0.0344
     },
     {
       "team": "Team Liquid",
@@ -118,7 +118,7 @@
       "wins": 5,
       "avg_pred": 0.4896,
       "actual_wr": 0.5,
-      "closing_rate": 0.0105
+      "closing_rate": 0.0104
     },
     {
       "team": "Maryville University",
@@ -132,9 +132,9 @@
       "team": "Movistar KOI",
       "n_games": 8,
       "wins": 2,
-      "avg_pred": 0.3348,
+      "avg_pred": 0.3349,
       "actual_wr": 0.25,
-      "closing_rate": -0.0848
+      "closing_rate": -0.0849
     }
   ],
   "throwers": [
@@ -152,15 +152,15 @@
       "wins": 3,
       "avg_pred": 0.4824,
       "actual_wr": 0.3333,
-      "closing_rate": -0.1491
+      "closing_rate": -0.149
     },
     {
       "team": "Movistar KOI",
       "n_games": 8,
       "wins": 2,
-      "avg_pred": 0.3348,
+      "avg_pred": 0.3349,
       "actual_wr": 0.25,
-      "closing_rate": -0.0848
+      "closing_rate": -0.0849
     },
     {
       "team": "Maryville University",
@@ -176,7 +176,7 @@
       "wins": 5,
       "avg_pred": 0.4896,
       "actual_wr": 0.5,
-      "closing_rate": 0.0105
+      "closing_rate": 0.0104
     },
     {
       "team": "MVK Esports",
@@ -222,9 +222,9 @@
       "team": "Karmine Corp",
       "n_games": 22,
       "wins": 15,
-      "avg_pred": 0.6475,
+      "avg_pred": 0.6474,
       "actual_wr": 0.6818,
-      "closing_rate": 0.0343
+      "closing_rate": 0.0344
     },
     {
       "team": "FURIA",
